@@ -1,16 +1,23 @@
 # uts_pemob
 
-A new Flutter project.
+Splash Screen
+![splash screen](https://github.com/user-attachments/assets/58a470bf-207b-46c8-81c4-7bf5d470e818)
 
-## Getting Started
+Biodata
+![Biodata page](https://github.com/user-attachments/assets/2e392c60-9461-41b7-a7cd-6bb9de724ac9)
+![Biodata page 2](https://github.com/user-attachments/assets/4d571035-66fd-47d0-9135-4bfaceac40a4)
 
-This project is a starting point for a Flutter application.
+Kontak
+![kontak ](https://github.com/user-attachments/assets/f515bfc4-2157-401a-9785-fae16d92e79e)
 
-A few resources to get you started if this is your first Flutter project:
+Kalkulator
+![kalkulator](https://github.com/user-attachments/assets/5da1838b-a114-42dd-9e1d-4e5ec08a04f7)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Cuaca
+![cuaca](https://github.com/user-attachments/assets/db1c8796-c73d-443c-95d8-3a5cb6debf66)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Berita
+![berita](https://github.com/user-attachments/assets/8e2fab88-5f62-424a-993d-f94c604ed77b)
+
+
+
