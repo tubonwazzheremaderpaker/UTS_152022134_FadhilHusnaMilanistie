@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\uts_pemob\build\windows\x64\CMakeFiles\9fb0cbbba6f38ce0c56e03dbd452225a\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{71F47185-FB5E-32CA-AB31-875F20974C42}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
